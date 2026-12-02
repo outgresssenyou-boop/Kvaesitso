@@ -73,10 +73,3 @@ sealed class Widget {
         }
     }
 }
-
-
-
-enum class WidgetType(val value: String) {
-    INTERNAL("internal"),
-    THIRD_PARTY("3rdparty")
-}
